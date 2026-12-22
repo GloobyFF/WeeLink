@@ -756,7 +756,7 @@
                 <p>visionOS client for pairing, game browsing, desktop controls, stream presets, and immersive playback.</p>
                 <a class="button primary" href="https://apps.apple.com/app/id6768342275">Download on the App Store</a>
               </div>
-              <div class="file-line"><span>Availability</span><span>App Store</span></div>
+              <div class="file-line"><span>China mainland</span><span><a lang="zh-CN" href="https://apps.apple.com/cn/app/weelink/id6768342275">中国大陆 App Store ↗</a></span></div>
             </article>
           </div>
         </div>
@@ -823,5 +823,12 @@
       </div>
     </footer>
   </div>
+  <script>
+    if (/^zh-(?:CN|Hans-CN)$/i.test(navigator.language)) {
+      for (const link of document.querySelectorAll('a[href="https://apps.apple.com/app/id6768342275"]')) {
+        link.href = "https://apps.apple.com/cn/app/weelink/id6768342275";
+      }
+    }
+  </script>
 </body>
 </html>

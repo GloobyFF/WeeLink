@@ -7,7 +7,7 @@ WeeLink is a Windows launcher for native PCVR streaming to Apple Vision Pro.
 **WeeLink 2.0.0** for Windows and Apple Vision Pro
 
 - [Download WeeLinkSetup-2.0.0.exe](https://github.com/GloobyFF/WeeLink/releases/download/v2.0.0/WeeLinkSetup-2.0.0.exe)
-- [Get WeeLink 2.0.0 for Apple Vision Pro on the App Store](https://apps.apple.com/app/id6768342275)
+- [Get WeeLink 2.0.0 for Apple Vision Pro on the App Store](https://apps.apple.com/app/id6768342275) · [中国大陆 App Store](https://apps.apple.com/cn/app/weelink/id6768342275)
 - [View release notes and SHA-256 checksum](https://github.com/GloobyFF/WeeLink/releases/tag/v2.0.0)
 
 ## Requirements
